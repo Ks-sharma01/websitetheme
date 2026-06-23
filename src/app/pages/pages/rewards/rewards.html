@@ -1,0 +1,112 @@
+<div class="text-center">
+<div>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl
+             font-semibold text-[#223555]">Rewards</h1>
+        <!-- <a href="/" class="text-white hover:text-[#B89B5E]">Home</a> 
+              <span class="text-[#999999] mx-2">/</span> -->
+
+        <!-- <a href="/about-us" class="text-white hover:text-[#B89B5E]">Rewards</a> -->
+
+</div>
+</div>
+
+<div
+  class="grid grid-cols-1 lg:grid-cols-2
+         px-4 sm:px-8 lg:px-30
+         py-10 lg:py-20
+         gap-10"
+>
+
+  @for(item of rewards; track item.id){
+
+    @if(item.id % 2 == 0){
+
+      <!-- Image -->
+      <div>
+        <img
+          [src]="item.image"
+          [alt]="item.heading"
+          class="w-full h-auto rounded-lg object-cover"
+        />
+      </div>
+
+      <!-- Content -->
+      <div class="flex flex-col justify-center">
+        <h1 class="text-3xl lg:text-4xl font-bold text-[#223555]">
+          {{ item.heading }}
+        </h1>
+
+        <p class="mt-2 text-[#B89B5E]">
+          {{ item.subHeading }}
+        </p>
+
+        <p
+          class="mt-6 whitespace-pre-line
+                 text-gray-700 leading-7"
+        >
+          {{ item.description }}
+        </p>
+      </div>
+
+    } @else {
+
+      <!-- Content -->
+      <div class="flex flex-col justify-center">
+        <h1 class="text-3xl lg:text-4xl font-bold text-[#223555]">
+          {{ item.heading }}
+        </h1>
+
+        <p class="mt-2 text-[#B89B5E]">
+          {{ item.subHeading }}
+        </p>
+
+        <p
+          class="mt-6 whitespace-pre-line
+                 text-gray-700 leading-7"
+        >
+          {{ item.description }}
+        </p>
+      </div>
+
+      <!-- Image -->
+      <div>
+        <img
+          [src]="item.image"
+          [alt]="item.heading"
+          class="w-full h-auto rounded-lg object-cover"
+        />
+      </div>
+
+    }
+
+  }
+
+</div>
+<!-- <div class="grid grid-cols-2 mx-30 my-20 gap-10 ">
+    @for(item of rewards; track item.id){
+        @if(item.id % 2 == 0){
+            <div>
+            <img [src]="item.image" class="" [alt]="item.heading"/>
+        </div>
+         <div>
+            <h1 class="text-4xl font-bold">{{item.heading}}</h1>
+            <p class="mt-2">{{item.subHeading}}</p>
+            <p class="mt-6 whitespace-pre-line">{{item.description}}</p>
+        </div>
+        }
+        @else{
+
+            <div>
+                <h1 class="text-4xl font-bold">{{item.heading}}</h1>
+                <p class="mt-2">{{item.subHeading}}</p>
+                <p class="mt-6 whitespace-pre-line">{{item.description}}</p>
+            </div>
+            <div>
+                <img [src]="item.image" class="" [alt]="item.heading"/>
+            </div>
+        }
+
+    }
+    
+    
+</div> -->

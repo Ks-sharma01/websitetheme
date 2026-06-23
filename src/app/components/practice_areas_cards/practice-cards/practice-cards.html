@@ -1,0 +1,43 @@
+<section class="bg-[#FFFFFF] py-5 lg:py-20 ">
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mx-8">
+
+      @for (item of practiceAreas; track $index) {
+
+      <div
+        class="group bg-white border border-gray-200 p-8 lg:p-10 text-center hover:bg-gray-100"
+      >
+
+        <!-- Icon -->
+        <div
+          class="text-5xl text-[#B89B5E] mb-6 transition-transform duration-300 group-hover:scale-110"
+        >
+           <i [class]="item.icon + ' text-4xl text-[#B89B5E]'"></i>
+
+        </div>
+
+        <!-- Title -->
+        <h3
+          class="text-2xl font-bold text-slate-900 mb-5"
+        >
+          {{ item.title }}
+        </h3>
+
+        <!-- Description -->
+        <p
+          class="text-gray-500 leading-8 text-base"
+        >
+          {{item.description}}
+        </p>
+
+      </div>
+
+      }
+
+    </div>
+
+  </div>
+</section>

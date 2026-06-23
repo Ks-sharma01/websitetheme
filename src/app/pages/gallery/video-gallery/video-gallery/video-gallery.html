@@ -1,0 +1,33 @@
+<div class="text-center">
+<div>
+    
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl
+             font-semibold text-[#223555]">Video Gallery</h1>
+        <!-- <a href="/" class="text-gray-600 hover:text-[#B89B5E]">Home</a> 
+              <span class="text-[#999999] mx-2">/</span> -->
+
+        <!-- <a href="/about-us" class="text-gray-600 hover:text-[#B89B5E]">Video Gallery</a> -->
+
+</div>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mx-10 mt-20 mb-10">
+
+  @for(item of videoGallery; track item.id){
+
+    <div class="relative w-full overflow-hidden rounded-xl shadow-lg"
+         style="padding-top:56.25%;">
+
+      <iframe
+        class="absolute top-0 left-0 w-full h-full"
+        [src]="getVideoUrl(item.videoId)"
+        title="YouTube video player"
+        frameborder="0"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+
+    </div>
+
+  }
+
+</div>

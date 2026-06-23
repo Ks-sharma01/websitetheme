@@ -1,0 +1,292 @@
+<app-header></app-header>
+ <div class="relative overflow-hidden h-100 sm:h-140 lg:h-175" id="home">
+
+  <!-- Slides -->
+  <div
+    class="flex h-full transition-transform duration-700 ease-in-out"
+    [style.transform]="'translateX(-' + (currentSlide * 100) + '%)'"
+  >
+
+    @for (slide of slides; track $index) {
+
+      <!-- <div
+        class="min-w-full h-full flex items-center"
+        [style.background-color]="slide.bgColor"
+      >
+
+        <div class="px-6 sm:px-10 lg:px-20 max-w-4xl">
+
+          <h1
+            class="text-white font-bold leading-tight
+                   text-4xl sm:text-5xl lg:text-7xl mb-2"
+          >
+            {{ slide.title1 }}
+          </h1>
+
+          <h1
+            class="text-white font-bold leading-tight
+                   text-4xl sm:text-5xl lg:text-7xl"
+          >
+            {{ slide.title2 }}
+          </h1>
+
+          <p
+            class="text-white mt-4 max-w-2xl
+                   text-base sm:text-lg lg:text-xl"
+          >
+            {{ slide.description }}
+          </p>
+
+          <button
+            class="mt-6 bg-[#B89B5E] px-6 py-3
+                   text-white font-semibold
+                   hover:bg-[#223555]
+                   transition duration-300"
+          >
+            LEARN MORE
+          </button>
+
+        </div>
+
+      </div> -->
+
+      <div
+  class="min-w-full h-full flex items-center bg-cover bg-center bg-no-repeat relative"
+  [style.background-image]="'url(' + slide.bgImage + ')'"
+>
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/50"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 px-6 sm:px-10 lg:px-20 max-w-4xl">
+
+    <h1
+      class="text-white font-bold leading-tight
+             text-4xl sm:text-5xl lg:text-7xl mb-2"
+    >
+      {{ slide.title1 }}
+    </h1>
+
+    <h1
+      class="text-white font-bold leading-tight
+             text-4xl sm:text-5xl lg:text-7xl"
+    >
+      {{ slide.title2 }}
+    </h1>
+
+    <p
+      class="text-white mt-4 max-w-2xl
+             text-base sm:text-lg lg:text-xl"
+    >
+      {{ slide.description }}
+    </p>
+
+    <!-- <button
+      class="mt-6 bg-[#B89B5E] px-6 py-3
+             text-white font-semibold
+             hover:bg-[#223555]
+             transition duration-300"
+    >
+      LEARN MORE
+    </button> -->
+
+  </div>
+
+</div>
+    }
+
+  </div>
+
+  <!-- Left Arrow -->
+  <button
+    (click)="prevSlide()"
+    class="absolute left-2 sm:left-4 lg:left-6 top-1/2 -translate-y-1/2
+           bg-white/20 hover:bg-white/30
+           text-white
+           w-10 h-10 sm:w-12 sm:h-12
+           rounded-full flex items-center justify-center"
+  >
+    ❮
+  </button>
+
+  <!-- Right Arrow -->
+  <button
+    (click)="nextSlide()"
+    class="absolute right-2 sm:right-4 lg:right-6 top-1/2 -translate-y-1/2
+           bg-white/20 hover:bg-white/30
+           text-white
+           w-10 h-10 sm:w-12 sm:h-12
+           rounded-full flex items-center justify-center"
+  >
+    ❯
+  </button>
+
+</div>
+<div
+  class="relative z-10 mx-auto -mt-10 lg:-mt-20
+         w-[95%] lg:w-[80%]
+         bg-[#223555]
+         px-6 sm:px-8 lg:px-12
+         py-8 lg:py-0
+         min-h-45 lg:h-40
+         rounded-lg shadow-xl"
+>
+
+  <div
+    class="flex flex-col lg:flex-row
+           items-center lg:items-center
+           justify-between
+           gap-6
+           h-full"
+  >
+
+    <!-- Content -->
+    <div class="text-center lg:text-left">
+
+      <h1
+        class="text-2xl sm:text-3xl lg:text-4xl
+               font-semibold text-white"
+      >
+        The Attorneys You Want On Your Side
+      </h1>
+
+      <p
+        class="text-[#B89B5E]
+               mt-2
+               text-sm sm:text-base lg:text-lg"
+      >
+        Every case is very important to us and we always
+        take care of them seriously.
+      </p>
+
+    </div>
+
+    <!-- Button -->
+    <!-- <div class="shrink-0">
+
+      <button
+        class="bg-[#B89B5E]
+               px-6 py-3
+               text-white font-semibold
+               rounded
+               hover:bg-[#2f466b]
+               transition duration-300"
+      >
+        LEARN MORE
+      </button>
+
+    </div> -->
+
+  </div>
+
+</div>
+<!-- <app-ourpromise></app-ourpromise> -->
+ <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 px-6 sm:px-10 lg:px-20 py-16 lg:py-24">
+
+  <!-- Image -->
+  <div class="flex justify-center">
+    <img
+      src="/attorney.png"
+      alt="Attorney"
+      class="w-full max-w-md lg:max-w-xl object-cover"
+    />
+  </div>
+
+  <!-- Content -->
+  <div class="flex flex-col justify-center space-y-4">
+
+    <h1
+      class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#223555]"
+    >
+      Our Promise?
+    </h1>
+
+    <p class="text-[#B89B5E] text-base sm:text-lg italic">
+      "we always take care of clients seriously"
+    </p>
+
+    <p
+      class="text-gray-500 leading-7 text-sm sm:text-base lg:text-lg"
+    >
+     At our firm, every client matters. We understand that legal challenges can be stressful and life-changing, which is why we provide personalized attention, clear communication, and dedicated representation throughout every stage of your case. Our experienced attorneys work tirelessly to protect your interests and achieve the best possible outcome.
+    </p>
+
+    <p
+      class="text-[#B89B5E] leading-7 text-sm sm:text-base lg:text-lg"
+    >
+     We believe that trust is the foundation of every successful attorney-client relationship. By combining legal expertise with compassion and integrity, we ensure that our clients feel informed, supported, and confident in the decisions they make. Whether you are facing a personal, business, or criminal legal matter, our team is committed to standing by your side.
+    </p>
+
+    <h3 class="text-xl sm:text-2xl font-semibold text-[#223555]">
+      - Carol Mongol
+      <span class="text-base text-gray-500 font-normal">
+        Rometheme
+      </span>
+    </h3>
+
+  </div>
+
+</div>
+<!-- <div class="scroll-mt-28">
+    <div class="bg-[#506476] h-144">
+
+<div  class="w-170 h-144 ml-30 text-start flex flex-col space-y-3"> 
+    <div class="mt-39"> 
+
+        <h1 class="text-white text-6xl font-bold mb-3">Welcome to</h1>
+        <h1 class="text-white text-6xl font-bold">Law & Attorney.</h1>
+        <p class="text-white text-lg mt-2">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod.</p>
+    </div>
+    <button class="bg-[#B89B5E] w-40 px-4 py-3 text-white font-semibold mt-4 hover:bg-[#223555] cursor-pointer">LEARN MORE</button>
+</div>
+
+
+<div class="grid grid-cols-2 mt-50 m-30">
+    
+        <div>
+            <img src="/attorney.png" height="50"/>
+        </div>
+        <div class="mt-20 space-y-2">
+            <h1>Our Promise?</h1>
+            <p>"we always take care of clients seriously"</p>
+            <p>Teritatis et quasi architecto. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolore mque laudantium, totam rem aperiam, eaque ipsa quae ab illo invent. Sed ut perspiciatis unde omnis iste natus error sitdolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod. Praesent interdum est gravida vehicula est node maecenas loareet morbi a dosis luctus novum est praesent. Magna est consectetur interdum modest dictum.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <h3>Carol Mongol <span>Rometheme</span></h3>
+        </div>
+
+</div>
+</div>
+    <app-practice-areas></app-practice-areas>
+    <app-practice-cards></app-practice-cards>
+    <app-clients-says></app-clients-says>
+    <app-attorney></app-attorney>
+
+</div> -->
+<div class="scroll-mt-28">
+    <app-about-us id="about-us"></app-about-us>
+
+</div>
+<div class="scroll-mt-28">
+    <app-testimonial id="testimonial"></app-testimonial>
+
+</div>
+<div class="scroll-mt-28">
+    <app-photo-gallery id="photo-gallery"></app-photo-gallery>
+
+</div>
+<div class="scroll-mt-28">
+
+    <app-video-gallery id="video-gallery"></app-video-gallery>
+</div>
+<div class="scroll-mt-28">
+
+    <app-team id="team"></app-team>
+</div>
+<app-rewards id="rewards" class="scroll-mt-28"></app-rewards>
+<app-services id="services" class="scroll-mt-28"></app-services>
+<app-achievement id="achievement" class="scroll-mt-28"></app-achievement>
+<app-vission-mission id="vission-mission" class="scroll-mt-28"></app-vission-mission>
+<app-practice-area id="practice-area" class="scroll-mt-28"></app-practice-area>
+<app-contact-us id="contact-us"></app-contact-us>
+<app-footer></app-footer>
